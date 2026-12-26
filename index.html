@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mirror Stage: camera motion capture</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header><h1>Mirror Stage</h1>
+<select id="quality"><option value="low">Low quality</option><option value="med" selected>Medium quality</option><option value="high">High quality</option></select>
+<select id="hero"><option value="human">Human</option><option value="robot">Robot</option><option value="ninja">Ninja</option><option value="vine">Vine Runner hero</option><option value="skeleton">Skeleton</option></select>
+<button id="map">Hit map</button><button id="rec">Record</button><button id="play">Replay</button>
+<select id="speed"><option value="1">1x</option><option value="0.5">0.5x</option><option value="0.25">0.25x</option></select>
+<button id="save">Export JSON</button><span id="hud"></span>
+<button id="start">Start camera</button>
+<button id="flip">Switch camera</button>
+<button id="boxes">Hide hitboxes</button></header>
+<main><div class="pane"><canvas id="cam"></canvas></div><div class="pane" id="stage"></div></main>
+<p id="status">Press Start camera. Step back until your whole body is visible to drive the legs.</p>
+<video id="video" playsinline muted hidden></video>
+
+<script type="module" src="app.js"></script>
+</body></html>
